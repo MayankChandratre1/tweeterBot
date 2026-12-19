@@ -84,7 +84,7 @@ const communityIds = [
         console.log(text);
         if(text.isSoftware){
             const randomCommunityId = communityIds[Math.floor(Math.random() * communityIds.length)];
-            const postInCommunity = Math.random() < 0.7; // 70% chance to post in a community
+            const postInCommunity = Math.random() < 0.1; // 70% chance to post in a community
             if (postInCommunity) {
                 console.log("Posting in a community...");
                  text = text.poll ?{
